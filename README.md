@@ -41,4 +41,4 @@ Things I drew in [DoodleDev](https://doodledev.app/) and then got working. Click
 </tr></tbody>
 </table>
 
-By [Mitch Ivin](https://mitchivin.com/). Not connected to Amazon, Apple, Nintendo or Sony.
+By [Mitch Ivin](https://mitchivin.com/).
